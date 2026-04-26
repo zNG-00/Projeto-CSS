@@ -1,0 +1,75 @@
+/* -- CSS => Folha de estilo em CASCATA */
+
+/* OBRIGATÓRIO ; */
+
+
+* {
+    background: rgb(255, 0, 0);
+}
+
+/* RGB = 
+    RED
+    GREEN
+    BLUE
+
+HEXADECIMAL => 0,1,2,3,4,5,6,7,8,9,A,B,C,D,E,F
+DECIMAL => 0,1,2,3,4,5,6,7,8,9
+
+*/
+
+* {
+    background: tomato;
+}
+
+.texto {
+    color: violet;
+    font-weight: bold;
+}
+
+.botao {
+    color: rgb(0, 0, 0);
+    background: green;
+    font-weight: bold;
+}
+
+
+#titulo {
+    color: yellow;
+    font-size: 65px;
+}
+
+#paragrafo {
+    color: blueviolet;
+    font-size: 85px;
+}
+
+#botao {
+    color: aquamarine;
+    font-size: 95px;
+}
+
+#outro-botao {
+    color: chartreuse;
+    font-size: 125px;
+    font-weight: bold;
+}
+
+* {
+    background: #FF0000;
+}
+
+
+h1 {
+    color: red;
+    background: black;
+}
+
+p {
+    color: yellow;
+    background: green;
+}
+
+button {
+    color: blue;
+    background: gray;
+}

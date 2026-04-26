@@ -1,0 +1,23 @@
+h1 {
+    color: gray;
+    font-size: 64px;
+    font-weight: bolder;
+    font-family: 'Roboto', sans-serif;
+    font-style: italic;
+    text-shadow: 10px 10px 10px #FF0;
+}
+
+p {
+    color: violet; /* Troca de cor */
+    font-size: 32px; /* Tamanho da letra */
+    font-weight: 500; /* Grossura da letra */
+    font-family: 'Roboto', sans-serif; /* Fonte da LEtra */
+    font-style: italic; /* Estilo da letra */
+    line-height: 30px; /* Espaço entre as linhas */
+    letter-spacing: 10px; /* Espaço entre as letras */
+    word-spacing: 30px; /* Espaço entre as palavras */
+    text-align: justify; /* Justificar texto */
+    text-transform: capitalize; /* alterar letras para todas maiusculas, minusculas ou só a primeira maiuscula */
+    text-decoration: line-through; /* Linha no texto, abaixo, acima ou no meio */
+
+}

@@ -1,0 +1,36 @@
+.vo {
+    font-size: 16px;
+}
+
+.pai {
+    width: 50vw;
+    height: 50vh;
+    background: blue;
+    color: rgb(0, 0, 0);
+    font-size: 2em;
+}
+
+.filho {
+    width: 50%;
+    height: 50%;
+    background: yellow;
+    color: violet;
+    font-size: 2em;
+}
+
+/* 
+UNIDADES DE MEDIDAS
+
+ ABSOLUTAS
+PX PIXELS <----------mais usado
+IN IMCHES/POLEGADAS
+CM / MM CENTÍMETRO / MILÍMETRO 
+
+ RELATIVAS
+    % CALCULA O TAMANHO RELATIVO AO ELEMENTO PAI
+    VW VIEW WIDTH 1VW É 1% DA LARGURA DA JANELA DO NAVEGADOR
+    VH VIEW HEIGHT 1VH É 1% DA ALTURA DA JANELA DO NAVEGADOR
+EM É UMA UNIDA RELATIVA AO ELEMENTO PAI
+REM É UMA UNIDADE RELATIVA AO ELEMENTO RAIZ
+
+*/
